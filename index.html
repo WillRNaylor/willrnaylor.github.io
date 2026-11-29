@@ -1,9 +1,139 @@
-<h1>William Naylors public website</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Mapped Runs</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-<h1>Runs</h1>
-<ul>
-  <li><a href="https://onthegomap.com/s/mdfi56ou">1.27 km Jubilee park loop</a></li>
-  <li><a href="https://onthegomap.com/s/4foj0jng">4.84 km Logan park loop</a></li>
-  <li><a href="https://onthegomap.com/s/qnnmltsr">9.85 km Leith saddle track loop</a></li>
-  
-</ul>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f4f5f7;
+      color: #222;
+      padding: 2rem 1rem;
+      line-height: 1.5;
+    }
+
+    header {
+      max-width: 1100px;
+      margin: 0 auto 2rem;
+    }
+
+    header h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+    }
+
+    .run-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .run-card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .run-card img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      background-color: #e2e5e9; /* Placeholder background if image is missing */
+      display: block;
+    }
+
+    .surface-bar {
+      height: 6px;
+      width: 100%;
+      background: linear-gradient(
+        to right,
+        #8e949b var(--road, 0%),
+        #3a9a5c var(--road, 0%)
+      );
+    }
+
+    .run-details {
+      list-style: none;
+      padding: .6rem .8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .run-details a {
+      color: #0066cc;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .run-details a:hover {
+      text-decoration: underline;
+    }
+
+    .run-distance {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #555;
+    }
+
+    .run-description {
+      font-size: 0.95rem;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mapped Runs</h1>
+  </header>
+
+  <main class="run-grid">
+
+    <!-- Copy and paste an <article> block to add more runs -->
+    <article class="run-card">
+      <img src="images/logan_park_loop_4k.png" alt="Map of Logan Park Loop">
+      <div class="surface-bar" style="--road: 25%;"></div>
+      <ul class="run-details">
+        <li><a href="https://onthegomap.com/s/9jbsf9os" target="_blank" rel="noopener">Logan Park 4k Loop</a></li>
+        <li class="run-distance">4.0 km</li>
+        <li class="run-description">3:1 road:trail. Some hills. Easy course</li>
+      </ul>
+    </article>
+
+    <article class="run-card">
+      <img src="images/image_2.png" alt="Map of Town Belt Trail">
+      <div class="surface-bar" style="--road: 90%;"></div>
+      <ul class="run-details">
+        <li><a href="https://example.com/run-2" target="_blank" rel="noopener">Town Belt Trail</a></li>
+        <li class="run-distance">12.2 km</li>
+        <li class="run-description">Rolling hills through the trees with a steep climb around the halfway mark.</li>
+      </ul>
+    </article>
+
+    <article class="run-card">
+      <img src="images/image_3.png" alt="Map of Coastal Ridge">
+      <div class="surface-bar" style="--road: 0%;"></div>
+      <ul class="run-details">
+        <li><a href="https://example.com/run-3" target="_blank" rel="noopener">Coastal Ridge</a></li>
+        <li class="run-distance">15.0 km</li>
+        <li class="run-description">Windy exposed ridge with solid gravel paths and great ocean views.</li>
+      </ul>
+    </article>
+
+  </main>
+
+</body>
+</html>
