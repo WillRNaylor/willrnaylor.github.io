@@ -29,6 +29,30 @@
       font-weight: 700;
     }
 
+    .run-section {
+      max-width: 1100px;
+      margin: 0 auto 2rem;
+    }
+
+    .run-section summary {
+      font-size: 1.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .run-section summary::marker {
+      color: #8e949b;
+    }
+
+    .run-section summary::-webkit-details-marker {
+      color: #8e949b;
+    }
+
+    .run-section .run-grid {
+      margin-top: 1.25rem;
+    }
+
     .run-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
@@ -96,42 +120,63 @@
 </head>
 <body>
 
-  <header>
+  <!-- <header>
     <h1>Mapped Runs</h1>
-  </header>
+  </header> -->
 
-  <main class="run-grid">
+  <main>
+    <details class="run-section" open>
+      <summary>Dunedin Runs</summary>
+      <div class="run-grid">
 
-    <!-- Copy and paste an <article> block to add more runs -->
-    <article class="run-card">
-      <img src="images/logan_park_loop_4k.png" alt="Map of Logan Park Loop">
-      <div class="surface-bar" style="--road: 25%;"></div>
-      <ul class="run-details">
-        <li><a href="https://onthegomap.com/s/9jbsf9os" target="_blank" rel="noopener">Logan Park 4k Loop</a></li>
-        <li class="run-distance">4.0 km</li>
-        <li class="run-description">3:1 road:trail. Some hills. Easy course</li>
-      </ul>
-    </article>
+        <!-- Copy and paste an <article> block to add more runs -->
+        <article class="run-card">
+        <img src="images/logan_park_loop_4k.png" alt="Map of Logan Park Loop">
+        <div class="surface-bar" style="--road: 25%;"></div>
+        <ul class="run-details">
+            <li><a href="https://onthegomap.com/s/9jbsf9os" target="_blank" rel="noopener">Logan Park 4k Loop</a></li>
+            <li class="run-distance">4.0 km</li>
+            <li class="run-description">Slightly hilly, but easy course.</li>
+        </ul>
+        </article>
 
-    <article class="run-card">
-      <img src="images/image_2.png" alt="Map of Town Belt Trail">
-      <div class="surface-bar" style="--road: 90%;"></div>
-      <ul class="run-details">
-        <li><a href="https://example.com/run-2" target="_blank" rel="noopener">Town Belt Trail</a></li>
-        <li class="run-distance">12.2 km</li>
-        <li class="run-description">Rolling hills through the trees with a steep climb around the halfway mark.</li>
-      </ul>
-    </article>
+        <article class="run-card">
+        <img src="images/Flag_swampy_back_loop.png" alt="Flagstaff swampy back loop">
+        <div class="surface-bar" style="--road: 0%;"></div>
+        <ul class="run-details">
+            <li><a href="https://onthegomap.com/s/d1tj21bl" target="_blank" rel="noopener">Town Belt Trail</a></li>
+            <li class="run-distance">14.6 km</li>
+            <li class="run-description">710 m ascent, but grade never much over 15%</li>
+        </ul>
+        </article>
 
-    <article class="run-card">
-      <img src="images/image_3.png" alt="Map of Coastal Ridge">
-      <div class="surface-bar" style="--road: 0%;"></div>
-      <ul class="run-details">
-        <li><a href="https://example.com/run-3" target="_blank" rel="noopener">Coastal Ridge</a></li>
-        <li class="run-distance">15.0 km</li>
-        <li class="run-description">Windy exposed ridge with solid gravel paths and great ocean views.</li>
-      </ul>
-    </article>
+        <article class="run-card">
+        <img src="images/Vauxhall_soldier_loop.png" alt="Vauxhall-soldier loop">
+        <div class="surface-bar" style="--road: 80%;"></div>
+        <ul class="run-details">
+            <li><a href="https://onthegomap.com/s/di2oavhg" target="_blank" rel="noopener">Coastal Ridge</a></li>
+            <li class="run-distance">10.9 km</li>
+            <li class="run-description">400m ascent, and slow downhill, with some 20% grade.</li>
+        </ul>
+        </article>
+
+        </div>
+    </details>
+
+    <details class="run-section" open>
+      <summary>Clyde Runs</summary>
+      <div class="run-grid">
+        <article class="run-card">
+          <img src="images/Golf_course_loop.png" alt="Map of golf course loop">
+          <div class="surface-bar" style="--road: 20%;"></div>
+          <ul class="run-details">
+            <li><a href="https://example.com/clyde-1" target="_blank" rel="noopener">Clyde River Track</a></li>
+            <li class="run-distance">3.43 km</li>
+            <li class="run-description">Quite a slow somewhat flat loop. 1/2 soft trail.</li>
+          </ul>
+        </article>
+      </div>
+    </details>
 
   </main>
 
